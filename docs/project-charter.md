@@ -20,6 +20,20 @@ system. The prototype will help service managers compare demand, capacity,
 and outcomes using consistently defined measures and track improvement actions
 from assignment through follow-up.
 
+## Project Scope
+
+### In Scope
+
+- Combine sample data from the three service areas in a local SQL Server database.
+- Define and test a set of performance measures for each service area.
+- Build Power BI reports and prototype a workflow for assigning and tracking
+  service improvement actions.
+
+### Out of Scope
+
+- Connecting to live City of Calgary systems or using identifiable personal data.
+- Deploying the prototype for operational use.
+
 ## Success Criteria
 
 1. For a selected month and recreation program, the attendance-based
