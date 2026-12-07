@@ -68,3 +68,11 @@ from assignment through follow-up.
   publishing depend on account access and licensing. These are open
   dependencies. Confirm access before relying on those features for the
   build or public demonstration.
+
+  ## Key Risks
+
+| Risk | Response |
+| --- | --- |
+| Power Apps or Power Automate access is unavailable when development begins. | Check account and licensing options early. If access is unavailable, document the workflow and its acceptance tests, and record which features could not be demonstrated. |
+| The three service areas take longer to model than planned. | Build and test the data-to-report workflow for Recreation Services first, then extend it to Fire and Community Services. |
+| Inconsistent KPI definitions cause SQL and Power BI results to differ. | Agree on each KPI's calculation and inclusion rules before building the report, then reconcile the results using the same test data and filters. |
