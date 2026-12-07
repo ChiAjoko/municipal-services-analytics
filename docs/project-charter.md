@@ -34,6 +34,15 @@ from assignment through follow-up.
 - Connecting to live City of Calgary systems or using identifiable personal data.
 - Deploying the prototype for operational use.
 
+## Key Stakeholders
+
+| Role | Responsibility in the simulation |
+| --- | --- |
+| Project sponsor | Sets priorities and accepts the prototype against the success criteria. |
+| Fire, Recreation, and Community Services managers | Identify the decisions the reports should support and validate that the measures are useful. |
+| Research and evaluation team | Defines KPIs, checks data quality, and reconciles dashboard results with SQL. |
+| Improvement action owners | Test whether they can record progress and document follow-up on assigned actions. |
+
 ## Success Criteria
 
 1. For a selected month and recreation program, the attendance-based
