@@ -76,3 +76,14 @@ from assignment through follow-up.
 | Power Apps or Power Automate access is unavailable when development begins. | Check account and licensing options early. If access is unavailable, document the workflow and its acceptance tests, and record which features could not be demonstrated. |
 | The three service areas take longer to model than planned. | Build and test the data-to-report workflow for Recreation Services first, then extend it to Fire and Community Services. |
 | Inconsistent KPI definitions cause SQL and Power BI results to differ. | Agree on each KPI's calculation and inclusion rules before building the report, then reconcile the results using the same test data and filters. |
+
+## Milestones
+
+| Milestone | Target | Evidence of completion |
+| --- | --- | --- |
+| Project definition | Days 1–2 | Charter and initial business requirements documented. |
+| Data foundation | Days 3–7 | SQL Server schema created and sample data loaded and checked. |
+| Analysis and reporting | Days 8–14 | Excel analysis completed and selected Power BI measures reconciled against SQL. |
+| Improvement workflow | Days 15–24 | Power Apps prototype and Power Automate workflows demonstrated, subject to account and licence access. |
+| Integration and testing | Days 25–28 | Test results recorded against the charter success criteria. |
+| Portfolio publication | Days 29–30 | GitHub Pages site links to completed deliverables and recorded demos. |
