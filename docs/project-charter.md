@@ -55,3 +55,16 @@ from assignment through follow-up.
 3. In a user acceptance test, a simulated service manager can assign an
    improvement action with an owner and due date. The owner can update
    its status and record a follow-up note that the manager can view.
+
+   ## Assumptions and Constraints
+
+- **Data availability.** Synthetic data will cover the core workflow in
+  all three service areas. Appropriately licensed public datasets may
+  supplement it where they fit the analysis.
+- **Time.** The project is planned around 90 hours. If the scope exceeds
+  that estimate, the priority is a working, tested prototype covering
+  data validation, KPI reporting, and improvement-action tracking.
+- **Microsoft access.** Power Apps, Power Automate, and public Power BI
+  publishing depend on account access and licensing. These are open
+  dependencies. Confirm access before relying on those features for the
+  build or public demonstration.
