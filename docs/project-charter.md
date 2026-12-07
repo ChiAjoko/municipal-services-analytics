@@ -49,3 +49,9 @@ from assignment through follow-up.
    fill rate displayed in Power BI matches the rate calculated
    independently in SQL using the same sessions, attendance counts,
    and available spots.
+2. For a sample data import containing a duplicate record and a missing
+   required field, the validation process flags both issues and excludes
+   the affected records from published performance totals until corrected.
+3. In a user acceptance test, a simulated service manager can assign an
+   improvement action with an owner and due date. The owner can update
+   its status and record a follow-up note that the manager can view.
