@@ -11,6 +11,8 @@ the objectives and success criteria in the [project charter](project-charter.md)
 | ID | Business requirement | Stakeholder | Decision supported |
 | --- | --- | --- | --- |
 | BR-01 | Recreation managers need to see how much available session capacity was used, by program and reporting month. | Recreation Services manager | Identify programs to review for scheduling or capacity adjustments. |
+| BR-02 | The research and evaluation team needs to identify and resolve data issues before reporting recreation performance. | Research and evaluation team | Decide whether imported data is ready for reporting or needs correction. |
+| BR-03 | Service managers need to know who owns each improvement action, when it is due, and what progress has been made. | Service managers | Decide which actions need follow-up. |
 
 ## Functional Requirements
 
