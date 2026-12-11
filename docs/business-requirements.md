@@ -57,3 +57,15 @@ to review Saturday swim lesson capacity. The owner changes the status
 to In Progress and adds a note that they are checking attendance and
 waitlist figures. When the manager reopens the action, they can see
 the updated status and the note.
+
+## Non-Functional Requirements
+
+### NFR-01 — Protect personal information in public deliverables
+
+Public datasets, reports, screenshots, and recorded demonstrations must
+use synthetic data or appropriately licensed public data. They must
+contain no identifiable personal information about real individuals.
+
+**Verification:** Before publication, review each public deliverable,
+including any underlying or downloadable data, and document the source
+of any public dataset used.
