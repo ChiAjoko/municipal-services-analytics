@@ -41,3 +41,19 @@ records from reporting totals until they are corrected and pass validation.
 session ID, one separate row missing its session date, and one valid
 row, the process flags both duplicate rows and the row with the missing
 date. Only the valid row contributes to the report.
+
+### FR-03 — Assign and update an improvement action
+
+The prototype must allow a service manager to create an improvement
+action with a title, an assigned owner, and a due date. It must prevent
+the manager from assigning the action if any of those fields is missing.
+
+The assigned owner must be able to update the action's status and save
+a follow-up note. The service manager must be able to see both updates
+on the same action record.
+
+**Acceptance example:** A Recreation Services manager assigns an action
+to review Saturday swim lesson capacity. The owner changes the status
+to In Progress and adds a note that they are checking attendance and
+waitlist figures. When the manager reopens the action, they can see
+the updated status and the note.
