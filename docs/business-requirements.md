@@ -29,3 +29,15 @@ the objectives and success criteria in the [project charter](project-charter.md)
 **Acceptance example:** Given four sessions that took place in the
 selected month, each with 20 available spots, and 72 total attendances,
 the report displays a fill rate of 90%.
+
+### FR-02 — Flag invalid recreation session records
+
+Before loading recreation session records for reporting, the import
+process must flag duplicate session IDs and records missing a required
+field. It must record the reason for each flag and exclude flagged
+records from reporting totals until they are corrected and pass validation.
+
+**Acceptance example:** Given a test import with two rows sharing a
+session ID, one separate row missing its session date, and one valid
+row, the process flags both duplicate rows and the row with the missing
+date. Only the valid row contributes to the report.
